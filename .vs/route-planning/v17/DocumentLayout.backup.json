@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Braixen\\dev\\ulearn\\route-planning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{521ECCD6-3A26-EFE9-4E07-C377D2E64499}|route-planning.csproj|c:\\users\\braixen\\dev\\ulearn\\route-planning\\pathfindertask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521ECCD6-3A26-EFE9-4E07-C377D2E64499}|route-planning.csproj|solutionrelative:pathfindertask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521ECCD6-3A26-EFE9-4E07-C377D2E64499}|route-planning.csproj|c:\\users\\braixen\\dev\\ulearn\\route-planning\\pointextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521ECCD6-3A26-EFE9-4E07-C377D2E64499}|route-planning.csproj|solutionrelative:pointextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PathFinderTask.cs",
+              "DocumentMoniker": "C:\\Users\\Braixen\\dev\\ulearn\\route-planning\\PathFinderTask.cs",
+              "RelativeDocumentMoniker": "PathFinderTask.cs",
+              "ToolTip": "C:\\Users\\Braixen\\dev\\ulearn\\route-planning\\PathFinderTask.cs*",
+              "RelativeToolTip": "PathFinderTask.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:44:17.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PointExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Braixen\\dev\\ulearn\\route-planning\\PointExtensions.cs",
+              "RelativeDocumentMoniker": "PointExtensions.cs",
+              "ToolTip": "C:\\Users\\Braixen\\dev\\ulearn\\route-planning\\PointExtensions.cs",
+              "RelativeToolTip": "PointExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:44:12.7Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
